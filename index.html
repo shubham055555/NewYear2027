@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#08090d">
+
+    <title>Happy New Year 2027 | From Shubham</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Fireworks Background -->
+    <canvas id="fireworks"></canvas>
+
+    <div class="grain"></div>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <!-- Header -->
+    <header class="topbar">
+
+        <a href="#" class="brand">
+            <span class="brand-mark">✦</span>
+            MIDNIGHT CELEBRATIONS
+        </a>
+
+        <button class="music-toggle" id="musicToggle">
+            <span class="music-icon">♫</span>
+            <span id="musicLabel">Play Music</span>
+        </button>
+
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <div class="eyebrow">
+                <span class="eyebrow-line"></span>
+                A NEW CHAPTER BEGINS
+                <span class="eyebrow-line"></span>
+            </div>
+
+            <p class="year-kicker">
+                GOODBYE 2026 ✧ HELLO 2027
+            </p>
+
+            <h1>
+                Happy New<br>
+                <span class="gold-text">Year</span>
+                <span class="year">2027</span>
+                <span class="sparkle">✦</span>
+            </h1>
+
+            <p class="hero-copy">
+                New dreams. New memories. New beginnings.<br>
+                May your year shine brighter than ever.
+            </p>
+
+            <!-- Personal Sender Name -->
+            <div class="sender-box">
+
+                <p class="sender-label">
+                    A PERSONAL WISH FROM
+                </p>
+
+                <h2 class="sender-name">
+                    Shubham Sharma
+                </h2>
+
+                <p class="sender-wish">
+                    Wishes You A Very Happy New Year! ✨
+                </p>
+
+                <p class="sender-message">
+                    Sending love, happiness and best wishes
+                    to you and your family.
+                </p>
+
+            </div>
+
+            <a href="#wishes" class="primary-btn">
+                Read My Wishes <span>↗</span>
+            </a>
+
+            <div class="scroll-hint">
+                <span></span>
+                SCROLL TO EXPLORE
+            </div>
+
+        </section>
+
+
+        <!-- Countdown -->
+        <section class="countdown-section">
+
+            <p class="section-label">
+                THE COUNTDOWN TO A FRESH START
+            </p>
+
+            <div class="countdown">
+
+                <div class="time-card">
+                    <strong id="days">000</strong>
+                    <span>DAYS</span>
+                </div>
+
+                <i>:</i>
+
+                <div class="time-card">
+                    <strong id="hours">00</strong>
+                    <span>HOURS</span>
+                </div>
+
+                <i>:</i>
+
+                <div class="time-card">
+                    <strong id="minutes">00</strong>
+                    <span>MINUTES</span>
+                </div>
+
+                <i>:</i>
+
+                <div class="time-card">
+                    <strong id="seconds">00</strong>
+                    <span>SECONDS</span>
+                </div>
+
+            </div>
+
+            <p class="countdown-note" id="countdownNote">
+                Every second brings a new possibility.
+            </p>
+
+        </section>
+
+
+        <!-- Personal Wishes -->
+        <section class="wish-section" id="wishes">
+
+            <div class="wish-card">
+
+                <div class="card-ornament">
+                    ✧ &nbsp; ✦ &nbsp; ✧
+                </div>
+
+                <p class="section-label">
+                    A LITTLE WISH FOR YOU
+                </p>
+
+                <h2>
+                    To My <span class="gold-text">Amazing Friends,</span>
+                </h2>
+
+                <p class="wish-message">
+
+                    May 2027 bring you endless reasons to smile,
+                    the courage to chase every dream, good health,
+                    real happiness, and unforgettable adventures.
+
+                    Thank you for being part of my journey.
+
+                    Here's to more laughter, crazy moments,
+                    success and beautiful memories together!
+
+                </p>
+
+                <div class="signature">
+                    With best wishes
+                    <span>♥</span>
+                </div>
+
+                <div class="sender-signature">
+                    — Shubham Sharma
+                </div>
+
+                <div class="card-ornament bottom-ornament">
+                    ✧ &nbsp; ✦ &nbsp; ✧
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Celebration -->
+        <section class="finale">
+
+            <p class="section-label">
+                MAKE THIS YEAR UNFORGETTABLE
+            </p>
+
+            <h2>
+                More Joy. More <span class="gold-text">Magic.</span><br>
+                More Moments.
+            </h2>
+
+            <button class="celebrate-btn" id="celebrateBtn">
+                Launch The Celebration
+                <span>✦</span>
+            </button>
+
+            <p class="final-note" id="finalNote">
+                Sending good vibes your way for 2027.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <span>
+            MADE WITH <b>♥</b> BY SHUBHAM SHARMA
+        </span>
+
+        <span>
+            HAPPY NEW YEAR · 2027
+        </span>
+
+    </footer>
+
+
+    <!-- Background Music -->
+    <audio
+        id="backgroundMusic"
+        src="music.mp3"
+        loop
+        preload="auto">
+    </audio>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
